@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Lucas Meyer</title>
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div>
+            <h1 class="title-name">Lucas Meyer</h1>
+            <p class="title-dev">Dev - Backend / Mobile</p>
+        </div>
+
+        <nav>
+            <ul class="list-menu">
+                <li class="list-item">Home</li>
+                <li class="list-item">Stacks</li>
+                <li class="list-item">Projects</li>
+                <li class="list-item mr-12">Contact</li>
+                <button id="btn-theme">
+                    <img src="imgs/dark_mode.svg" alt="Trocar Tema">
+                </button>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="aboutme-section">
+        <div class="aboutme-text">
+            <h2 class="text-lg">Olá, eu sou</h2>
+            <h1 class="text-3xl font-bold mt-1">Lucas Meyer</h1>
+            <p class="mb-4 opacity-80">Backend e Mobile Developer</p>
+
+            <p>
+                Sou desenvolvedor Backend e Mobile, apaixonado por transformar ideias em soluções práticas e eficientes.
+                Tenho experiência no desenvolvimento de aplicações focadas em desempenho, organização e boas práticas de
+                código, sempre buscando criar sistemas escaláveis e fáceis de manter.
+            </p>
+
+            <div class="contact">
+                <img class="wide-icons" src="imgs/linkedin-icon.svg">
+                <img class="wide-icons" src="imgs/github-icon.svg">
+                <button class="button-start">Vamos Conversar</button>
+            </div>
+        </div>
+
+        <div class="aboutme-image">
+            <img class="img-profile" src="imgs/perfil-molde.svg">
+        </div>
+    </section>
+
+    <section class="stacks-section">
+        <h1 class="section-title">Skills</h1>
+
+        <div class="cards-skills">
+            <div class="skills-icons"><img src="imgs/kotlin-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/php-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/laravel-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/postgresql-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/oracle-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/docker-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/typescript-icon.svg"></div>
+            <div class="skills-icons"><img src="imgs/vue-icon.svg"></div>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <h1 class="section-title">Meus Projetos</h1>
+
+        <div class="cards-projects">
+            <div class="div-project">
+                <img src="img-teste.png">
+                <h2>Bolso Amigo</h2>
+
+                <div class="project-techs">
+                    <span class="techs-projects">PHP</span>
+                    <span class="techs-projects">Laravel</span>
+                    <span class="techs-projects">Typescript</span>
+                    <span class="techs-projects">Vue</span>
+                </div>
+            </div>
+
+            <div class="div-project">
+                <img src="img-teste.png">
+                <h2>Rateia AE</h2>
+
+                <div class="project-techs">
+                    <span class="techs-projects">Kotlin</span>
+                    <span class="techs-projects">Postgre</span>
+                    <span class="techs-projects">UI/UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h1 class="section-title">Contato</h1>
+
+        <div class="contact-container">
+            <form class="contact-form">
+                <input type="email" placeholder="Seu email">
+                <textarea placeholder="Sua mensagem"></textarea>
+                <button type="submit">Enviar mensagem</button>
+            </form>
+
+            <div class="contact-links">
+                <a href="#" class="contact-link">
+                    <img src="imgs/email-icon.svg">
+                    <span>lucasmeyer.scs@gmail.com</span>
+                </a>
+
+                <a href="#" class="contact-link">
+                    <img src="imgs/whatsapp-icon.svg">
+                    <span>WhatsApp</span>
+                </a>
+
+                <a href="#" class="contact-link">
+                    <img src="imgs/linkedin-icon.svg">
+                    <span>LinkedIn</span>
+                </a>
+
+                <a href="#" class="contact-link">
+                    <img src="imgs/github-icon.svg">
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="text-center">© 2025 Lucas Meyer — Backend & Mobile Developer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
